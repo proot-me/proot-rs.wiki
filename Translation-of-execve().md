@@ -39,7 +39,7 @@ The most important point is that we need to replace the first argument of `execv
 
 In this phase, `loader-shim` has been loaded into the tracee process, and we need to generate the load script based on the `LoadInfo` generated in the previous phase, and write it to tracee's memory space. load script, which is a collection of `LoadStatements`, is defined in `loader-shim/src/script.rs`. `loader-shim` loads the real dynamic linker/loader and the ELF file that needs to be executed according to these statements. After this is done, `loader-shim` jump to the program entry point. This is the end of its mission.
 
-## Some useful links
+## Some Useful Links
 
 - [[source code] how does kernel handle script file](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/fs/binfmt_script.c)
 - How programs get run [[1]](https://lwn.net/Articles/630727/), [[2]](https://lwn.net/Articles/631191/)
