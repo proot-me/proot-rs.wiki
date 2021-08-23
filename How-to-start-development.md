@@ -61,7 +61,27 @@ If you want to build the release version (which usually means executable size op
 
 ### Cross-Compiling
 
+#### Supported Targets
+
+Cross-compiling to these targets is currently supported:
+
+- x86_64-unknown-linux-musl
+- x86_64-unknown-linux-gnu
+- x86_64-linux-android
+- i686-unknown-linux-musl
+- i686-unknown-linux-gnu
+- i686-linux-android
+- armv7-unknown-linux-musleabihf
+- armv7-unknown-linux-gnueabihf
+- arm-linux-androideabi
+- aarch64-unknown-linux-musl
+- aarch64-unknown-linux-gnu
+- aarch64-linux-android
+
+#### Cross-Compiling with `cargo`
+
 If you want to build proot-rs for other platforms, use the `-CARGO_BUILD_TARGET` environment variable.
+
 For example, to compile to a 32-bit arm platform Linux device, and using glibc as dynamic linker.
 - First you need to install the appropriate ``target`` for the current rust toolchain.
   ```shell
